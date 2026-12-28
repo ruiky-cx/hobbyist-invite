@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" fill="none">
+  <!-- PLACEHOLDER ILLUSTRATION: replace this file with the real hero artwork (PNG/WebP/SVG). Update the import in pages/auth/components/LoginIllustration.tsx if the extension changes. -->
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2f8"/>
+      <stop offset="1" stop-color="#cfd8e6"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b7bf5" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#2b7bf5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="290" cy="425" rx="250" ry="26" fill="#0a1f3b" fill-opacity="0.07"/>
+
+  <!-- Laptop screen -->
+  <g transform="rotate(-4 200 190)">
+    <rect x="60" y="40" width="340" height="230" rx="14" fill="#ffffff" stroke="#d3dff3" stroke-width="3"/>
+    <rect x="74" y="54" width="312" height="202" rx="8" fill="#f6f9ff"/>
+    <rect x="74" y="54" width="52" height="202" rx="8" fill="#ffffff"/>
+    <rect x="84" y="70" width="32" height="6" rx="3" fill="#2b7bf5"/>
+    <rect x="84" y="90" width="28" height="5" rx="2.5" fill="#d3dff3"/>
+    <rect x="84" y="106" width="30" height="5" rx="2.5" fill="#d3dff3"/>
+    <rect x="84" y="122" width="26" height="5" rx="2.5" fill="#d3dff3"/>
+    <rect x="140" y="68" width="80" height="9" rx="4.5" fill="#0a1f3b"/>
+    <rect x="140" y="92" width="58" height="34" rx="6" fill="#ffffff" stroke="#e1e9f6"/>
+    <rect x="204" y="92" width="58" height="34" rx="6" fill="#ffffff" stroke="#e1e9f6"/>
+    <rect x="268" y="92" width="58" height="34" rx="6" fill="#ffffff" stroke="#e1e9f6"/>
+    <rect x="332" y="92" width="44" height="34" rx="6" fill="#ffffff" stroke="#e1e9f6"/>
+    <rect x="148" y="102" width="28" height="6" rx="3" fill="#0a1f3b"/>
+    <rect x="212" y="102" width="22" height="6" rx="3" fill="#0a1f3b"/>
+    <rect x="276" y="102" width="24" height="6" rx="3" fill="#0a1f3b"/>
+    <rect x="140" y="138" width="236" height="82" rx="6" fill="#ffffff" stroke="#e1e9f6"/>
+    <path d="M148 205 L172 190 L196 198 L222 172 L250 184 L278 160 L306 176 L334 158 L368 168 L368 214 L148 214 Z" fill="url(#chartFill)"/>
+    <path d="M148 205 L172 190 L196 198 L222 172 L250 184 L278 160 L306 176 L334 158 L368 168" stroke="#2b7bf5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="140" y="228" width="120" height="6" rx="3" fill="#d3dff3"/>
+    <rect x="140" y="240" width="90" height="6" rx="3" fill="#e1e9f6"/>
+  </g>
+
+  <!-- Laptop base -->
+  <path d="M20 318 L388 282 L470 352 L84 398 Z" fill="url(#base)" stroke="#c3cfe0" stroke-width="2"/>
+  <path d="M112 330 L350 306 L398 346 L142 372 Z" fill="#b8c4d8"/>
+  <path d="M120 336 L346 313 L388 347 L148 370 Z" fill="#a9b6cc"/>
+
+  <!-- Plant -->
+  <g transform="translate(70 40)">
+  <rect x="12" y="270" width="48" height="52" rx="8" fill="#f3f1ec" stroke="#d9d4c8"/>
+  <path d="M36 270 C20 240 14 218 22 196 C34 214 40 238 36 270 Z" fill="#4fa26a"/>
+  <path d="M36 270 C46 236 58 218 74 212 C70 238 56 258 36 270 Z" fill="#3b8a57"/>
+  <path d="M36 270 C34 240 36 214 44 190 C54 216 50 244 36 270 Z" fill="#5bb77a"/>
+  </g>
+
+  <!-- Shipping box -->
+  <path d="M388 222 L506 196 L540 232 L540 346 L424 374 L388 340 Z" fill="#c99a62"/>
+  <path d="M388 222 L506 196 L540 232 L424 262 Z" fill="#dcb27e"/>
+  <path d="M424 262 L540 232 L540 346 L424 374 Z" fill="#b8854f"/>
+  <path d="M452 250 L486 242 L486 256 L452 264 Z" fill="#e8cfa6" fill-opacity="0.8"/>
+  <circle cx="478" cy="304" r="18" fill="#1f2f5c" fill-opacity="0.85"/>
+  <path d="M472 314 V294 h8 a6 6 0 010 12 h-3" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Label printer -->
+  <path d="M300 340 L430 322 L470 358 L470 408 L340 428 L300 392 Z" fill="#2f5fc4"/>
+  <path d="M300 340 L430 322 L470 358 L340 380 Z" fill="#4a7de0"/>
+  <path d="M340 380 L470 358 L470 408 L340 428 Z" fill="#244fa8"/>
+  <path d="M316 372 L360 326 L400 322 L350 372 Z" fill="#ffffff" stroke="#c3cfe0"/>
+  <rect x="324" y="352" width="46" height="5" fill="#0a1f3b" fill-opacity="0.8" transform="rotate(-18 324 352)"/>
+</svg>

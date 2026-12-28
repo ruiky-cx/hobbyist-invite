@@ -1,74 +1,23 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0060e6">
-<meta name="description" content="Hobbyist: the marketplace for hobbyists.">
-<meta property="og:title" content="Join me on Hobbyist">
-<title>Hobbyist</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='10' fill='%230060e6'/%3E%3C/svg%3E">
-<style>
-  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    padding: 24px 16px; box-sizing: border-box; text-align: center; background: #fff; color: #4a586e;
-    font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
-  svg { height: 52px; width: auto; }
-  h1 { margin: 32px 0 0; font-size: 26px; color: #0a1f3b; }
-  p { margin: 16px 0 0; }
-  #code { margin-top: 8px; font-size: 24px; font-weight: 700; letter-spacing: .1em; color: #0a1f3b; user-select: all; -webkit-user-select: all; overflow-wrap: anywhere; }
-  #copy { margin-top: 4px; padding: 8px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: #0060e6; cursor: pointer; }
-  nav { margin-top: 32px; width: 100%; max-width: 320px; }
-  nav a { display: block; margin-top: 12px; padding: 12px 16px; border: 1px solid #0060e6; border-radius: 12px; font-size: 14px; font-weight: 600; color: #0060e6; text-decoration: none; }
-  nav a#open { background: #0060e6; color: #fff; }
-  a:focus-visible, button:focus-visible { outline: 2px solid #0060e6; outline-offset: 2px; }
-  [hidden] { display: none !important; }
-</style>
-</head>
-<body>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 44" role="img" aria-label="Hobbyist">
-  <rect x="0" y="3" width="38" height="38" rx="10" fill="#0060e6"/>
-  <path d="M 6.5 23.7 L 9.5 23.7 Q 11.5 23.7 12.3 26 L 14.1 31 Q 14.8 32.7 15.5 30.7 L 19 12.7 Q 19.6 10.2 20.3 12.7 L 23.5 24.7 Q 24.2 27 25.5 25 L 26.7 23.2 Q 27.7 22 29.5 22 L 30.5 22" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="34.2" cy="22" r="1.9" fill="#fff"/>
-  <text x="48" y="32" font-size="28" font-weight="700" fill="#0a1f3b">Hobbyist</text>
-</svg>
-<h1 id="title">Get the Hobbyist app</h1>
-<div id="invite" hidden>
-  <p>Enter this invite code when you sign up:</p>
-  <p id="code"></p>
-  <button type="button" id="copy">Copy code</button>
-</div>
-<nav>
-  <a id="open" hidden>Open the app</a>
-  <a href="https://apps.apple.com/app/id1616179394">Get it on the App Store</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hobbyist.hobbyistforall">Get it on Google Play</a>
-</nav>
-<script>
-  // GitHub Pages shows this page for every address it has no file for, such as /invite/CODE and /post/12.
-  // Only letters and digits are accepted, the same as in the apps.
-  (function () {
-    var get = function (id) { return document.getElementById(id) }
-    var invite = location.pathname.match(/\/invite\/([A-Za-z0-9]{4,32})\/?$/)
-    var post = location.pathname.match(/\/post\/([0-9]+)\/?$/)
-    var open = get('open')
-    if (invite) {
-      var code = invite[1].toUpperCase()
-      document.title = 'Join me on Hobbyist'
-      get('title').textContent = 'You are invited to Hobbyist'
-      get('code').textContent = code
-      get('invite').hidden = false
-      open.href = 'hobbyist://invite/' + code
-      open.hidden = false
-      get('copy').onclick = function () {
-        if (!navigator.clipboard) return // the code can be selected
-        navigator.clipboard.writeText(code).then(function () { get('copy').textContent = 'Copied' }, function () {})
-      }
-    } else if (post) {
-      document.title = 'A post on Hobbyist'
-      get('title').textContent = 'See this post in the Hobbyist app'
-      open.href = 'hobbyist://post/' + post[1]
-      open.hidden = false
-    }
-  })()
-</script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Hobbyist: the marketplace for hobbyists." />
+    <meta name="theme-color" content="#0060e6" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Hobbyist</title>
+    <script type="module" crossorigin src="/assets/index-BNFbZcZH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BqCrrdB-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Please enable JavaScript to use Hobbyist.</noscript>
+  </body>
 </html>
