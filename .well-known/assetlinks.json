@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hobbyist.hobbyistforall",
+      "sha256_cert_fingerprints": ["CC:4F:BA:79:8B:A8:9B:68:B6:85:F5:75:B3:BC:5A:FB:90:E1:A9:5C:BA:8B:29:18:25:D6:DC:EB:92:DD:12:7D"]
+    }
+  }
+]

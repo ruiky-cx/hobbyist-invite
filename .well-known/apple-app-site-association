@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["83R68R6YDY.com.hobbyist.hobbyistforall"],
+        "components": [{ "/": "/post/*" }, { "/": "/invite/*" }]
+      }
+    ]
+  }
+}
